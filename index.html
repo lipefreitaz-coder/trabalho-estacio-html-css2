@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EnergyFit — Academia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">EnergyFit</h1>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#home">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#modalidades">Modalidades</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container">
+        <h2>Transforme seu corpo. Supere seus limites.</h2>
+        <p>Planos flexíveis, treinos orientados e professores certificados.</p>
+        <a class="cta" href="#contato">Faça sua pré-matrícula</a>
+      </div>
+    </section>
+
+    <section id="sobre" class="container about">
+      <h3>Sobre a EnergyFit</h3>
+      <p>A EnergyFit é uma academia criada para pessoas que desejam resultados reais com segurança e acompanhamento profissional. Equipamentos modernos, ambiente climatizado e aulas para todos os níveis.</p>
+      <div class="features">
+        <article>
+          <h4>Profissionais</h4>
+          <p>Equipe certificada e acompanhamento personalizado.</p>
+        </article>
+        <article>
+          <h4>Estrutura</h4>
+          <p>Equipamentos modernos e ambiente seguro.</p>
+        </article>
+        <article>
+          <h4>Aulas</h4>
+          <p>HIIT, Funcional, Yoga e muito mais.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="modalidades" class="container modalities">
+      <h3>Modalidades e Planos</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Musculação</h4>
+          <p>Treinos orientados com aparelhos e acompanhamento.</p>
+        </article>
+        <article class="card">
+          <h4>HIIT</h4>
+          <p>Aulas intensas para queimar gordura e ganhar condicionamento.</p>
+        </article>
+        <article class="card">
+          <h4>Yoga</h4>
+          <p>Equilíbrio, mobilidade e recuperação.</p>
+        </article>
+      </div>
+      <div class="plans">
+        <h4>Planos</h4>
+        <ul>
+          <li>Mensal — R$ 119,90</li>
+          <li>Trimestral — R$ 329,90</li>
+          <li>Anual — R$ 1.199,00</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="galeria" class="container gallery">
+      <h3>Galeria</h3>
+      <p>(Imagens institucionais da academia. Substitua pelas suas fotos.)</p>
+      <div class="grid">
+        <div class="placeholder">Foto 1</div>
+        <div class="placeholder">Foto 2</div>
+        <div class="placeholder">Foto 3</div>
+      </div>
+    </section>
+
+    <section id="imc" class="container imc">
+      <h3>Calculadora de IMC</h3>
+      <form id="imc-form" onsubmit="return false;">
+        <label>Seu peso (kg): <input type="number" id="peso" min="20" max="300" step="0.1" required></label>
+        <label>Sua altura (m): <input type="number" id="altura" min="0.8" max="2.5" step="0.01" required></label>
+        <button id="calc-imc">Calcular IMC</button>
+        <p id="imc-result" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="blog" class="container blog">
+      <h3>Blog</h3>
+      <article>
+        <h4>5 dicas para começar na academia</h4>
+        <p>Comece devagar, foque na técnica e mantenha consistência. (Exemplo de conteúdo.)</p>
+      </article>
+    </section>
+
+    <section id="contato" class="container contact">
+      <h3>Contato e Pré-matrícula</h3>
+      <form id="contact-form" novalidate>
+        <label>Nome completo:<input name="nome" type="text" required></label>
+        <label>E-mail:<input name="email" type="email" required></label>
+        <label>Telefone / WhatsApp:<input name="telefone" type="tel"></label>
+        <label>Plano de interesse:
+          <select name="plano">
+            <option>Mensal</option>
+            <option>Trimestral</option>
+            <option>Anual</option>
+          </select>
+        </label>
+        <label>Mensagem:<textarea name="mensagem" rows="4"></textarea></label>
+        <button type="submit">Enviar Pré-matrícula</button>
+        <p id="contact-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-info">
+        <h4>Localização</h4>
+        <p>Av. Exemplo, 123 — Fortaleza, CE</p>
+        <p>WhatsApp: (85) 9XXXX-XXXX</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 EnergyFit — Todos os direitos reservados.</p>
+      <p><a href="#politica">Política de Privacidade</a></p>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
